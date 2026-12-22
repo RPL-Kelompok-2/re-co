@@ -6,8 +6,8 @@ Arya Dwi Ramadhan (202343500410)
 Elsa Nurfadilah (202343500461)
 
 ## Dokumen Proyek
-1. [SRS](Kelompok2/1-SRS)
-2. [Use Case Diagram](Kelompok2/02-UseCase-Diagram)
+1. [SRS](Kelompok 2/1. SRS.pdf)
+2. [Use Case Diagram](Kelompok 2/10. PPT PRESENTASI.pdf)
 3. [Class Diagram](docs/03-Class-Diagram)
 4. [Activity Diagram](docs/04-Activity-Diagram)
 5. [Sequence Diagram](docs/05-Sequence-Diagram)
