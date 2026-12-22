@@ -1,11 +1,23 @@
-RE &co - Website toko pakaian online RE &co PHP Native + MySQL
+## RE &co - Website toko pakaian online RE &co PHP Native + MySQL
 
-Kelompok 2 
+## Kelompok 2 
 Femas Nuraditya (202343500431)
 Arya Dwi Ramadhan (202343500410)
 Elsa Nurfadilah (202343500461)
 
-PERSIAPAN
+## Dokumen Proyek
+1. [SRS](Kelompok2/1-SRS)
+2. [Use Case Diagram](Kelompok2/02-UseCase-Diagram)
+3. [Class Diagram](docs/03-Class-Diagram)
+4. [Activity Diagram](docs/04-Activity-Diagram)
+5. [Sequence Diagram](docs/05-Sequence-Diagram)
+6. [Deployment Diagram](docs/06-Deployment-Diagram)
+7. [Hasil Figma](docs/07-Figma)
+8. [Pengujian Software](docs/08-Pengujian)
+9. [Hasil Sistem](docs/09-Hasil-Sistem)
+10. [PPT Presentasi](docs/10-Presentasi)
+
+## PERSIAPAN
 1. Install XAMPP dan VS Code.
 2. Extract folder re-co ke C:\xampp\htdocs\ sehingga alamat folder menjadi C:\xampp\htdocs\re-co.
 3. Buka XAMPP Control Panel, klik Start pada Apache dan MySQL.
@@ -13,13 +25,13 @@ PERSIAPAN
 5. Pilih tab Import, pilih file database/reco_db.sql, lalu klik Import/Go.
 6. Buka http://localhost/re-co/
 
-BUAT AKUN ADMIN
+## BUAT AKUN ADMIN
 1. Daftar akun lewat http://localhost/re-co/auth/register.php
 2. Buka phpMyAdmin > database reco_db > tabel users.
 3. Edit role akun yang dibuat dari customer menjadi admin (atau owner).
 4. Logout, lalu login kembali. Admin bisa membuka http://localhost/re-co/admin/dashboard.php
 
-CATATAN PENTING
+## CATATAN PENTING
 - Koneksi database default XAMPP: host localhost, user root, password kosong.
   Jika MySQL Anda memakai password, ubah config/database.php.
 - QRIS pada starter ini belum terhubung ke payment gateway. Masukkan gambar QRIS resmi toko dan lakukan verifikasi pembayaran secara manual sebelum pesanan diproses.
