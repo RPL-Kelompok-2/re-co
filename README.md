@@ -14,7 +14,7 @@ Elsa Nurfadilah (202343500461)
 6. [Deployment Diagram](Kelompok-2/6-DEPLOYMENT-DIAGRAM.pdf)
 7. [Hasil Figma](https://www.figma.com/design/YOmBVUha9z0sPZXi9m58ow/RPL---Kelomok-2--Sistem-Informasi-Penjualan-dan-Manajemen-Stok-Produk-Toko-Baju-?node-id=2-2451&t=mISNmjBfZH8BWkRk-1)
 8. [Pengujian Software](Kelompok-2/8-PENGUJIAN-FILE.pdf)
-9. [Hasil Sistem](docs/09-Hasil-Sistem)
+9. [Hasil Sistem](Source code di repositori ini)
 10. [PPT Presentasi](docs/10-Presentasi)
 
 ## PERSIAPAN
