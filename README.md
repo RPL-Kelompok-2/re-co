@@ -15,7 +15,7 @@ Elsa Nurfadilah (202343500461)
 7. [Hasil Figma](https://www.figma.com/design/YOmBVUha9z0sPZXi9m58ow/RPL---Kelomok-2--Sistem-Informasi-Penjualan-dan-Manajemen-Stok-Produk-Toko-Baju-?node-id=2-2451&t=mISNmjBfZH8BWkRk-1)
 8. [Pengujian Software](Kelompok-2/8-PENGUJIAN-FILE.pdf)
 9. Hasil Sistem (Source code di repository ini)
-10. [PPT Presentasi](docs/10-Presentasi)
+10. [PPT Presentasi](Kelompok-2/10-PPT-PRESENTASI.pdf)
 
 ## PERSIAPAN
 1. Install XAMPP dan VS Code.
