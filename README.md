@@ -3,7 +3,7 @@
 ## Kelompok 2 
 Femas Nuraditya (202343500431)
 Arya Dwi Ramadhan (202343500410)
-Elsa Nurfadilah (202343500461)
+Elsa Nurfadilah (202343500451)
 
 ## Dokumen Proyek
 1. [SRS](Kelompok-2/1-SRS.pdf)
